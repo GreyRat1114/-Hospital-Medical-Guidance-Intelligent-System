@@ -1,0 +1,17 @@
+{
+  "admin": {
+    "password": "123",
+    "is_admin": true,
+    "name": "系统管理员"
+  },
+  "zzq": {
+    "password": "123156",
+    "is_admin": false,
+    "name": "zzq"
+  },
+  "gr": {
+    "password": "123156",
+    "is_admin": false,
+    "name": "gr"
+  }
+}
